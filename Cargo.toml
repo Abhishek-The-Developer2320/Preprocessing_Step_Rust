@@ -1,0 +1,10 @@
+[package]
+name = "Benchmark"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+polars = { version = "0.41", features = ["lazy", "csv", "dtype-categorical", "serde"] }
+anyhow = "1.0"
+
+hashbrown = { version = "0.14.3", features = ["raw"] }
